@@ -32,11 +32,11 @@ Most tools ship through our [Homebrew tap](https://github.com/madstone-tech/home
 
 ```bash
 brew tap madstone-tech/tap
-brew install --cask ayida     # also: flint, git-msg
-brew install ason             # also: veve-cli
+brew install --cask ayida     # also: mdstn-cipher, flint, git-msg
+brew install ason             # also: veve-cli, kbvault
 ```
 
-Full install and usage guides for each tool are at [docs.mdstn.dev](https://docs.mdstn.dev).
+Install and usage guides for ayida, Cipher, ason, flint, git-msg and veve-cli are at [docs.mdstn.dev](https://docs.mdstn.dev).
 
 ## Stack
 

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://docs.mdstn.dev
+    about: Guides and references for Madstone tools.
+  - name: Report a security vulnerability
+    url: https://github.com/madstone-tech/.github/blob/main/SECURITY.md
+    about: Do not open a public issue. Follow the security policy instead.
